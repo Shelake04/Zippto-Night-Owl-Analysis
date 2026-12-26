@@ -1,5 +1,34 @@
 # Zippto Night Owl — Final Business Analysis Report
 
+# CFO Memo
+
+To: Chief Financial Officer, Zippto  
+Subject: Financial Evaluation and Recommendations for the Night Owl Initiative
+
+### Executive Recommendation
+
+The Night Owl initiative demonstrates strong delivery performance but currently faces profitability challenges. I recommend improving unit economics before expanding the service or introducing free delivery universally.
+
+### Key Financial Findings
+
+1. Night-time profitability: Average contribution is -₹21.52 per night order, compared with +₹97.17 per day order.
+2. Fixed operating costs: Night operations incurred ₹20,60,800 in fixed store costs over the 56-night evaluation period.
+3. Delivery performance: Night-time on-time delivery was 80.31%, compared with 66.58% during the day.
+4. Refunds: Night-time refund rate was 2.72%, compared with 1.81% during the day.
+5. Free delivery experiment: Treatment increased night orders per customer by 14.85%, with a 95% confidence interval of 10.09%–19.83%. However, the final-week lift was approximately -0.03%, indicating no clear sustained effect.
+
+### Recommended Actions
+
+- Improve average basket value and contribution per night order.
+- Investigate high-cost locations, particularly Hyderabad.
+- Reduce night-time refunds and operational inefficiencies.
+- Use targeted promotions instead of universal free delivery.
+- Evaluate sustained incremental contribution before expanding Night Owl.
+
+### Final Decision
+
+Continue the Night Owl initiative with focused operational improvements, but postpone large-scale expansion until night-time unit economics become consistently positive.
+
 ## 1. Executive Summary
 
 Zippto is a 10-minute grocery delivery business that launched its Night Owl service between midnight and 4:00 AM across Bengaluru, Gurugram, Hyderabad, and Mumbai.
@@ -10,7 +39,7 @@ The analysis indicates that night-time orders have better on-time delivery perfo
 
 The free-delivery experiment increased night orders per customer, but the improvement in order volume did not necessarily translate into better contribution economics.
 
-**Overall finding:** Zippto should focus on improving night-time profitability and city-level operational efficiency before expanding the Night Owl service broadly.
+Overall finding: Zippto should focus on improving night-time profitability and city-level operational efficiency before expanding the Night Owl service broadly.
 
 ## 2. Project Objectives
 
@@ -249,5 +278,5 @@ Overall, the analysis recommends improving the financial sustainability of Night
 
 ---
 
-**Project:** Zippto Night Owl Analysis  
-**Focus:** Business Analytics, Operational Performance, Experiment Analysis, and Profitability  
+Project: Zippto Night Owl Analysis  
+Focus: Business Analytics, Operational Performance, Experiment Analysis, and Profitability  
